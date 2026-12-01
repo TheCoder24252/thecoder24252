@@ -1,5 +1,5 @@
 <p align='center'>
-  <a>
+  <a href='https://thecoder24252.github.io'>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="Logo-Dark.png" />
       <source media="(prefers-color-scheme: light)" srcset="Logo-Light.png" />
