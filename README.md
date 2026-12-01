@@ -1,8 +1,10 @@
 <p align='center'>
-  <picture>
+  <a>
+    <picture>
       <source media="(prefers-color-scheme: dark)" srcset="Logo-Dark.png" />
       <source media="(prefers-color-scheme: light)" srcset="Logo-Light.png" />
       <img src="Logo-Light.png" alt="Vault logo" width="512px" />
-  </picture>
+    </picture>
+  </a>
 </p>
 
