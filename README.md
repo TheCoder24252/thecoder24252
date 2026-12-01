@@ -7,4 +7,9 @@
     </picture>
   </a>
 </p>
-
+<h1>Hello</h1>
+<p>I am TheCoder24252 and I like computer programming.</p>
+<h1>Tech Skills</h1>
+<p>Html, Javascript, CSS, Java, Rust, C++, Python and a bit of SQL</p>
+<h1>Interests</h1>
+<p>Speed cubing, Chess, Soccer, Minecraft, Geometry Dash</p>
