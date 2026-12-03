@@ -8,7 +8,13 @@
   </a>
 </p>
 <h1>Hello</h1>
-<p>I am TheCoder24252 and I mainly like making small projects.</p>
+<p>I am TheCoder24252 and I mainly like making small projects.
+<ul>
+  <li>Current Project: <a href='https://thecoder24252.github.io/vault.html'>Vault - Password Manager</a></li>
+  <li>Learning: Rust</li>
+</ul>
+
+</p>
 <h1>Skills</h1>
 <div align="left">
   <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,java,python,rust,cpp,apple,windows,vscode,visualstudio,github&theme=dark" >
