@@ -8,9 +8,11 @@
   </a>
 </p>
 <h1>Hello</h1>
-<p>I am TheCoder24252 and I like computer programming.</p>
-<h1>Tech Skills</h1>
-<p>Html, Javascript, CSS, Node.js, Java, Rust, C++, Python and a bit of SQL</p>
+<p>I am TheCoder24252 and I mainly like making small projects.</p>
+<h1>Skills</h1>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,java,python,rust,cpp,apple,windows,vscode,visualstudio,github&theme=dark" >
+</div>
 <h1>Interests</h1>
 <p>Speed cubing, Chess, Soccer, Minecraft, Geometry Dash</p>
 <picture>
