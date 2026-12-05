@@ -8,9 +8,7 @@
   </a>
 </p>
 <img align='center' src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&random=false&width=435&lines=I+am+a+coder;I+am+a+speedcuber;I+am+a+video+gamer;I+am+a+chess+player" alt="Typing SVG" />
-<ul>
-  <li>Current Project: <a href='https://thecoder24252.github.io/vault.html'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fvault-password-manager&disable_animations=false&theme=shadow_red'></a></li>
-</ul>
+
 
 </p>
 <h1>Skills</h1>
@@ -25,3 +23,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheCoder24252/thecoder24252/output/github-contribution-grid-snake-dark.svg">
   <img alt="Snake animation" src="https://raw.githubusercontent.com/TheCoder24252/thecoder24252/output/github-contribution-grid-snake.svg">
 </picture>
+<h1>Projects</h1>
+<a href='https://thecoder24252.github.io/vault.html'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fvault-password-manager&disable_animations=false&theme=shadow_red'></a>
+<a href='https://thecoder24252.github.io/Cube-Lab'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCube-Lab&disable_animations=false&theme=shadow_red'></a>
+<a href='https://thecoder24252.github.io/turnclock'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fturnclock&disable_animations=false&theme=shadow_red'></a>
+<a href='https://thecoder24252.github.io/CFOP-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCFOP-Learner&disable_animations=false&theme=shadow_red'></a>
+<a href='https://thecoder24252.github.io/ZBLL-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FZBLL-Learner&disable_animations=false&theme=shadow_red'></a>
+<a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&disable_animations=false&theme=shadow_red'></a>
