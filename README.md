@@ -7,7 +7,7 @@
     </picture>
   </a>
 </p>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&random=true&width=435&lines=I+am+a+coder;I+am+a+speedcuber;I+am+a+video+gamer;I+am+a+chess+player" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&random=false&width=435&lines=I+am+a+coder;I+am+a+speedcuber;I+am+a+video+gamer;I+am+a+chess+player" alt="Typing SVG" />
 <ul>
   <li>Current Project: <a href='https://thecoder24252.github.io/vault.html'>Vault - Password Manager</a></li>
 </ul>
