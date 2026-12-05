@@ -17,6 +17,8 @@
 </div>
 <h1>Interests</h1>
 <p>Speed cubing, Chess, Soccer, Minecraft, Geometry Dash</p>
+<h1>Contacts and Websites</h1>
+<a href='https://discord.com/users/1451191140572336249'><img src='https://img.shields.io/badge/thecoder24252-5865F2?logo=discord&logoColor=white&style=for-the-badge'></a>
 <h1>Stats</h1>
 <img src="https://streak-stats.demolab.com?user=TheCoder24252&theme=git-dark" alt="GitHub Streak" />
 <picture>
