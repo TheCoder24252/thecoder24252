@@ -11,7 +11,6 @@
 <p>I am TheCoder24252 and I mainly like making small projects.
 <ul>
   <li>Current Project: <a href='https://thecoder24252.github.io/vault.html'>Vault - Password Manager</a></li>
-  <li>Learning: Rust</li>
 </ul>
 
 </p>
