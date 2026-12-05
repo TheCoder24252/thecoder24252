@@ -15,8 +15,6 @@
 <div align="left">
   <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,java,python,rust,cpp,apple,windows,vscode,visualstudio,github&theme=dark" >
 </div>
-<h1>Interests</h1>
-<p>Speed cubing, Chess, Soccer, Minecraft, Geometry Dash</p>
 <h1>Contacts and Websites</h1>
 <a href='https://thecoder24252.github.io'><img src='https://img.shields.io/badge/Website-FF0000?logoColor=white&style=for-the-badge'></a>
 <a href='https://thecoder24252.itch.io'><img src='https://img.shields.io/badge/itch.io-FA5C5C?logo=Itch.io&logoColor=white&style=for-the-badge'></a>
