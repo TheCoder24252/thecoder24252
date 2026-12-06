@@ -32,3 +32,92 @@
 <a href='https://thecoder24252.github.io/CFOP-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCFOP-Learner&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/ZBLL-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FZBLL-Learner&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&show_owner=false&disable_animations=false&theme=shadow_red'></a>
+<h1>Interests</h1>
+<h1>Personal Rubik's Cube Records</h1>
+
+<table>
+  <tr>
+  	<th>Event</th>
+    <th>Single</th>
+    <th>Mean of 3</th>
+    <th>Average of 5</th>
+    <th>Average of 12</th>
+  </tr>
+  <tr>
+    <th>3x3x3</td>
+    <td>6.43</td>
+    <td>7.32</td>
+    <td>7.71</td>
+    <td>8.12</td>
+  </tr>
+  <tr>
+    <th>2x2x2</td>
+    <td>1.84</td>
+    <td>1.98</td>
+    <td>2.14</td>
+    <td>2.37</td>
+  </tr>
+  <tr>
+    <th>4x4x4</td>
+    <td>24.83</td>
+    <td>26.54</td>
+    <td>27.43</td>
+    <td>29.69</td>
+  </tr>
+  <tr>
+    <th>5x5x5</td>
+    <td>44.86</td>
+    <td>47.94</td>
+    <td>49.51</td>
+    <td>51.43</td>
+  </tr>
+  <tr>
+    <th>6x6x6</td>
+    <td>1:25.52</td>
+    <td>1:32.81</td>
+    <td>1:34.58</td>
+    <td>1:38.62</td>
+  </tr>
+  <tr>
+    <th>7x7x7</td>
+    <td>2:05.29</td>
+    <td>2:15.16</td>
+    <td>2:18.04</td>
+    <td>2:25.80</td>
+  </tr>
+  <tr>
+    <th>3x3x3 OH</td>
+    <td>16.36</td>
+    <td>16.91</td>
+    <td>17.25</td>
+    <td>18.34</td>
+  </tr>
+  <tr>
+    <th>3x3x3 BLD</td>
+    <td>26.23</td>
+    <td>27.49</td>
+    <td>27.62</td>
+    <td>28.07</td>
+  </tr>
+  <tr>
+    <th>Megaminx</td>
+    <td>49.12</td>
+    <td>50.54</td>
+    <td>52.68</td>
+    <td>55.83</td>
+  </tr>
+  <tr>
+    <th>Pyraminx</td>
+    <td>2.07</td>
+    <td>2.15</td>
+    <td>2.36</td>
+    <td>2.67</td>
+  </tr>
+  <tr>
+    <th>Skewb</td>
+    <td>1.95</td>
+    <td>2.03</td>
+    <td>2.17</td>
+    <td>2.29</td>
+  </tr>
+</table>
