@@ -19,6 +19,11 @@
 <a href='https://thecoder24252.github.io'><img src='https://img.shields.io/badge/Website-FF0000?logoColor=white&style=for-the-badge'></a>
 <a href='https://thecoder24252.itch.io'><img src='https://img.shields.io/badge/itch.io-FA5C5C?logo=Itch.io&logoColor=white&style=for-the-badge'></a>
 <a href='https://discord.com/users/1451191140572336249'><img src='https://img.shields.io/badge/discord-5865F2?logo=Discord&logoColor=white&style=for-the-badge'></a>
+<h1>Interests</h1>
+<a href='#personal-rubiks-cube-records'><img src='https://img.shields.io/badge/speedcubing-blue?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDJoNS41djUuNUgyVjJ6bTcuMjUgMGg1LjV2NS41aC01LjVWMnpNMTYuNSAySDIyVjcuNWgtNS41VjJ6TTIgOS4yNWg1LjV2NS41SDJ2LTUuNXptNy4yNSAwaDUuNXY1LjVoLTUuNXYtNS41em03LjI1IDBIMjJ2NS41aC01LjV2LTUuNXpNMiAxNi41aDUuNVYyMkgydi01LjV6bTcuMjUgMGg1LjVWMjJoLTUuNXYtNS41em03LjI1IDBIMjJWMjJoLTUuNXYtNS41eiIvPjwvc3ZnPg=='></a>
+<img src='https://img.shields.io/badge/Chess-7FA650?style=for-the-badge&logo=chessdotcom&logoColor=white'>
+<img src='https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDRoNHY0SDRWNHptMTIgMGg0djRoLTRWNHptLTggNGg4djRIODBWNy45OXpNNiAxMmgydjZoLTJ2LTZ6bTEwIDBoMnY2aC0ydi02em0tOCAwaDh2NGgtOHYtNHoiLz48L3N2Zz4='>
+<img src='https://img.shields.io/badge/Geometry%20Dash-F5A623?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTIgMmg2djZIMlYyem0xNCAwaDZ2NmgtNlYyek01IDE1aDE0djVINVYxNXoiLz48L3N2Zz4='>
 <h1>Stats</h1>
 <img src="https://streak-stats.demolab.com?user=TheCoder24252&theme=git-dark" alt="GitHub Streak" />
 <picture>
@@ -32,8 +37,6 @@
 <a href='https://thecoder24252.github.io/CFOP-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCFOP-Learner&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/ZBLL-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FZBLL-Learner&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&show_owner=false&disable_animations=false&theme=shadow_red'></a>
-<h1>Interests</h1>
-<a href=''><img src='https://img.shields.io/badge/speedcubing-blue?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDJoNS41djUuNUgyVjJ6bTcuMjUgMGg1LjV2NS41aC01LjVWMnpNMTYuNSAySDIyVjcuNWgtNS41VjJ6TTIgOS4yNWg1LjV2NS41SDJ2LTUuNXptNy4yNSAwaDUuNXY1LjVoLTUuNXYtNS41em03LjI1IDBIMjJ2NS41aC01LjV2LTUuNXpNMiAxNi41aDUuNVYyMkgydi01LjV6bTcuMjUgMGg1LjVWMjJoLTUuNXYtNS41em03LjI1IDBIMjJWMjJoLTUuNXYtNS41eiIvPjwvc3ZnPg=='></a>
 <h1>Personal Rubik's Cube Records</h1>
 
 <table>
