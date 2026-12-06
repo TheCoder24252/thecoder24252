@@ -9,7 +9,7 @@
 </p>
 <img align='center' src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&random=false&width=435&lines=I+am+a+coder;I+am+a+speedcuber;I+am+a+video+gamer;I+am+a+chess+player" alt="Typing SVG" />
 
-
+<img alt='quote of the day' src='https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=grow_out_in&layout=neon&font=default&quoteType=quote-for-the-day&bgColor=black&fontColor=red'>
 </p>
 <h1>Skills</h1>
 <div align="left">
