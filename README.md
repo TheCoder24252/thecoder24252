@@ -31,4 +31,4 @@
 <a href='https://thecoder24252.github.io/turnclock'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fturnclock&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/CFOP-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCFOP-Learner&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/ZBLL-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FZBLL-Learner&disable_animations=false&theme=shadow_red'></a>
-<a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&disable_animations=false&theme=shadow_red'></a>
+<a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&show_owner=false&disable_animations=false&theme=shadow_red'></a>
