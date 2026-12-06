@@ -33,6 +33,7 @@
 <a href='https://thecoder24252.github.io/ZBLL-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FZBLL-Learner&disable_animations=false&theme=shadow_red'></a>
 <a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&show_owner=false&disable_animations=false&theme=shadow_red'></a>
 <h1>Interests</h1>
+<a href=''><img src='https://img.shields.io/badge/speedcubing-blue?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDJoNS41djUuNUgyVjJ6bTcuMjUgMGg1LjV2NS41aC01LjVWMnpNMTYuNSAySDIyVjcuNWgtNS41VjJ6TTIgOS4yNWg1LjV2NS41SDJ2LTUuNXptNy4yNSAwaDUuNXY1LjVoLTUuNXYtNS41em03LjI1IDBIMjJ2NS41aC01LjV2LTUuNXpNMiAxNi41aDUuNVYyMkgydi01LjV6bTcuMjUgMGg1LjVWMjJoLTUuNXYtNS41em03LjI1IDBIMjJWMjJoLTUuNXYtNS41eiIvPjwvc3ZnPg=='></a>
 <h1>Personal Rubik's Cube Records</h1>
 
 <table>
