@@ -32,15 +32,15 @@
   <img alt="Snake animation" src="https://raw.githubusercontent.com/TheCoder24252/thecoder24252/output/github-contribution-grid-snake.svg">
 </picture>
 <h1>Projects</h1>
-<p>
+
 <a href='https://thecoder24252.github.io/vault.html'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fvault-password-manager&disable_animations=false&theme=shadow_red'></a>
-<a href='https://thecoder24252.github.io/Cube-Lab'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCube-Lab&disable_animations=false&theme=shadow_red'></a></p>
-<p>
+<a href='https://thecoder24252.github.io/Cube-Lab'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCube-Lab&disable_animations=false&theme=shadow_red'></a>
+
 <a href='https://thecoder24252.github.io/turnclock'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fturnclock&disable_animations=false&theme=shadow_red'></a>
-<a href='https://thecoder24252.github.io/CFOP-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCFOP-Learner&disable_animations=false&theme=shadow_red'></a></p>
-<p>
+<a href='https://thecoder24252.github.io/CFOP-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FCFOP-Learner&disable_animations=false&theme=shadow_red'></a>
+
 <a href='https://thecoder24252.github.io/ZBLL-Learner'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2FZBLL-Learner&disable_animations=false&theme=shadow_red'></a>
-<a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&show_owner=false&disable_animations=false&theme=shadow_red'></a></p>
+<a href='https://thecoder24252.github.io/games'><img src='https://github-stats-extended.vercel.app/api/pin?username=TheCoder24252&repo=thecoder24252%2Fgames&show_owner=false&disable_animations=false&theme=shadow_red'></a>
 <h1>Personal Rubik's Cube Records</h1>
 
 <table>
